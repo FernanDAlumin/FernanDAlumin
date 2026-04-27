@@ -1,4 +1,4 @@
-# Hi, I'm FernanDAlumin
+# Hi, I'm Wangrunze Lyu
 
 I build, learn, and document software projects.
 
