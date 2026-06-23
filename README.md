@@ -8,4 +8,4 @@ Previously interested in Organic Chemistry and Cybersecurity. Now exploring RDMA
 
 ## Contact
 
-- Email: lwrzATbuptDOTeduDOTcn
+- Email: lwrz\[AT\]bupt\[DOT\]edu\[DOT\]cn
